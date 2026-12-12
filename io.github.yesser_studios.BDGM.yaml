@@ -60,8 +60,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/yesser-studios/bdgm.git
-        tag: bdgm-play-v0.7.1-appstream-fix
-        commit: c7e3e78d2d3ea65a8994701d65713c75ccbb89ee
+        tag: bdgm-play-v0.7.1-branding
+        commit: d0a27ee734ec8f91c578d789fac7eb0543d06e93
       - ./cargo-sources.json
 
   - name: dotnet
